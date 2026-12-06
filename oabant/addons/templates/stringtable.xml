@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="oabant">
+    <Package name="JMS_AI_UK_Arid">
+        <Key ID="JMS_UK">
+            <Original>Commonwealth</Original>
+        </Key>
+        <Key ID="british_arid_army">
+            <Original>the British north african army contains both units from the homeland british forces but also it's colonies</Original>
+        </Key>
+    </Package>
+    <Package name="JMS_AI_WEH_Arid">
+        <Key ID="JMS_AFK_Arid">
+            <Original>Afrika Korps Forces</Original>
+        </Key>
+        <Key ID="WER_Afrika_Corps">
+            <Original>german forces in africa</Original>
+        </Key>
+    </Package>
+    <Package name="JMS_CIV_ARB">
+        <Key ID="CIV_LYB">
+            <Original>Civilians</Original>
+        </Key>
+        <Key ID="JMS_CIV_LYB">
+            <Original>Libyan Civilians</Original>
+        </Key>
+    </Package>
+    <Package name="JMS_Reb_ARB">
+        <Key ID="JMS_REB_LYB">
+            <Original>Libyan resistance</Original>
+        </Key>
+        <Key ID="REB_LYB">
+            <Original>Resistance fighters for a free lybia</Original>
+        </Key>
+    </Package>
+    <Package name="JMS_Riv_COL">
+        <Key ID="JMS_RIV_LYB">
+            <Original>Free Lybian Army</Original>
+        </Key>
+        <Key ID="RIV_LYB">
+            <Original>British Supported Lybian Rebels</Original>
+        </Key>
+    </Package>
+</Project>
